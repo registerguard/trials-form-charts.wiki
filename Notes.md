@@ -4,6 +4,7 @@
   * Under quickfacts
 * Google sheet is 55 columns wide, may need to create sheet for each event, then `='men-100'!A1`
 * Using [Discovery](http://github.com/registerguard/discovery/) as my guide 
+* The routes in tarbell_config.py is where the goods for downloading the file in a specific format comes from
 
 Main goals:
 
